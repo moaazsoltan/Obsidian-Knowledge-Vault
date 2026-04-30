@@ -1,0 +1,126 @@
+---
+tags:
+aliases: 741ec1ae-7a28-4291-9f70-5d24beeda59e
+created: 2025-11-02 14:22:41
+modified: 2025-11-02 14:22:41
+visit-later: true
+parent:
+---
+# `= this.file.name`
+
+# After 1000 hours of prompt engineering, I found the 6 patterns that actually matter
+
+[
+
+Tips and Tricks
+
+](https://www.reddit.com/r/PromptEngineering/?f=flair_name%3A%22Tips%20and%20Tricks%22)
+
+I'm a tech lead who's been obsessing over prompt engineering for the past year. After tracking and analyzing over 1000 real work prompts, I discovered that successful prompts follow six consistent patterns.
+
+I call it KERNEL, and it's transformed how our entire team uses AI.
+
+**Here's the framework:**
+
+**K - Keep it simple**
+
+- Bad: 500 words of context
+    
+- Good: One clear goal
+    
+- Example: Instead of "I need help writing something about Redis," use "Write a technical tutorial on Redis caching"
+    
+- Result: 70% less token usage, 3x faster responses
+    
+
+**E - Easy to verify**
+
+- Your prompt needs clear success criteria
+    
+- Replace "make it engaging" with "include 3 code examples"
+    
+- If you can't verify success, AI can't deliver it
+    
+- My testing: 85% success rate with clear criteria vs 41% without
+    
+
+**R - Reproducible results**
+
+- Avoid temporal references ("current trends", "latest best practices")
+    
+- Use specific versions and exact requirements
+    
+- Same prompt should work next week, next month
+    
+- 94% consistency across 30 days in my tests
+    
+
+**N - Narrow scope**
+
+- One prompt = one goal
+    
+- Don't combine code + docs + tests in one request
+    
+- Split complex tasks
+    
+- Single-goal prompts: 89% satisfaction vs 41% for multi-goal
+    
+
+**E - Explicit constraints**
+
+- Tell AI what NOT to do
+    
+- "Python code" → "Python code. No external libraries. No functions over 20 lines."
+    
+- Constraints reduce unwanted outputs by 91%
+    
+
+**L - Logical structure** Format every prompt like:
+
+1. Context (input)
+    
+2. Task (function)
+    
+3. Constraints (parameters)
+    
+4. Format (output)
+    
+
+**Real example from my work last week:**
+
+_Before KERNEL:_ "Help me write a script to process some data files and make them more efficient"
+
+- Result: 200 lines of generic, unusable code
+    
+
+_After KERNEL:_
+
+Task: Python script to merge CSVs
+Input: Multiple CSVs, same columns
+Constraints: Pandas only, <50 lines
+Output: Single merged.csv
+Verify: Run on test_data/
+
+- Result: 37 lines, worked on first try
+    
+
+**Actual metrics from applying KERNEL to 1000 prompts:**
+
+- First-try success: 72% → 94%
+    
+- Time to useful result: -67%
+    
+- Token usage: -58%
+    
+- Accuracy improvement: +340%
+    
+- Revisions needed: 3.2 → 0.4
+    
+
+**Advanced tip:** Chain multiple KERNEL prompts instead of writing complex ones. Each prompt does one thing well, feeds into the next.
+
+The best part? This works consistently across GPT-5, Claude, Gemini, even Llama. It's model-agnostic.
+
+I've been getting insane results with this in production. My team adopted it and our AI-assisted development velocity doubled.
+
+Try it on your next prompt and let me know what happens. Seriously curious if others see similar improvements.

@@ -1,0 +1,11 @@
+{
+  "accentColor": "#0d8ca5",
+  "nativeMenus": false,
+  "enabledCssSnippets": [
+    "note_embe_adjustment",
+    "better print"
+  ],
+  "cssTheme": "AnuPpuccin",
+  "showRibbon": true,
+  "showViewHeader": true
+}

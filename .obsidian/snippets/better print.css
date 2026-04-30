@@ -1,0 +1,28 @@
+@media print {
+  /* Keep all images inside printable width */
+  .markdown-rendered img,
+  .markdown-preview-view img,
+  figure.image-captions-figure img,
+  .image-captions-figure img {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+
+  /* Disable floats (left/right) that can push content out of margins */
+  figure.image-captions-figure,
+  .image-captions-figure {
+    float: none !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Captions shouldn’t force extra width */
+  figcaption.image-captions-caption,
+  .image-captions-caption {
+    max-width: 100% !important;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+}

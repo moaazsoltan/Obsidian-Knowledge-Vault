@@ -1,0 +1,675 @@
+{
+  "workspaces": {
+    "Main Workspace Layout": {
+      "main": {
+        "id": "eacb3f54124e4289",
+        "type": "split",
+        "children": [
+          {
+            "id": "fd8199e054add1fd",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "3f203bd6d8de9c37",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "New tab"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "e2e8a3ef9ba6ab66",
+        "type": "split",
+        "children": [
+          {
+            "id": "ae74cda17264d7ae",
+            "type": "tabs",
+            "dimension": 60.46511627906976,
+            "children": [
+              {
+                "id": "1dedec2bc6bde9db",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": false
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "Files"
+                }
+              },
+              {
+                "id": "4f69c3af76067444",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "homework",
+                    "matchingCase": false,
+                    "explainSearch": false,
+                    "collapseAll": true,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical"
+                  },
+                  "icon": "lucide-search",
+                  "title": "Search"
+                }
+              },
+              {
+                "id": "e74e1ead6e89b746",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {},
+                  "icon": "lucide-bookmark",
+                  "title": "Bookmarks"
+                }
+              }
+            ]
+          },
+          {
+            "id": "adf2c60e3321141f",
+            "type": "tabs",
+            "dimension": 39.53488372093023,
+            "children": [
+              {
+                "id": "ffc2a9192a5e8b5d",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "followCursor": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "Outline"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 287.5
+      },
+      "right": {
+        "id": "e375f44c1a9f303c",
+        "type": "split",
+        "children": [
+          {
+            "id": "d77d97d3305a682e",
+            "type": "tabs",
+            "dimension": 30.426356589147286,
+            "children": [
+              {
+                "id": "1c4271ae35b8e855",
+                "type": "leaf",
+                "state": {
+                  "type": "file-properties",
+                  "state": {},
+                  "icon": "lucide-info",
+                  "title": "File properties"
+                }
+              },
+              {
+                "id": "ce6e5fa307e64f2f",
+                "type": "leaf",
+                "state": {
+                  "type": "calendar",
+                  "state": {},
+                  "icon": "calendar-with-checkmark",
+                  "title": "Calendar"
+                }
+              }
+            ],
+            "currentTab": 1
+          },
+          {
+            "id": "c022190713330440",
+            "type": "tabs",
+            "dimension": 34.49612403100775,
+            "children": [
+              {
+                "id": "48a5fc23851649e8",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "Engineering/Software_Engineering/Programming/Programming_Paradigms/Functional_Programming/Debugging FP.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": false
+                  },
+                  "icon": "links-coming-in",
+                  "title": "Backlinks for Debugging FP"
+                }
+              },
+              {
+                "id": "09174896ee70d893",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-going-out",
+                  "title": "Outgoing links"
+                }
+              }
+            ],
+            "currentTab": 1
+          },
+          {
+            "id": "8fb82430ffccf73e",
+            "type": "tabs",
+            "dimension": 35.077519379844965,
+            "children": [
+              {
+                "id": "81a483f947948c94",
+                "type": "leaf",
+                "state": {
+                  "type": "localgraph",
+                  "state": {
+                    "options": {
+                      "collapse-filter": false,
+                      "search": "",
+                      "localJumps": 2,
+                      "localBacklinks": true,
+                      "localForelinks": true,
+                      "localInterlinks": true,
+                      "showTags": false,
+                      "showAttachments": false,
+                      "hideUnresolved": false,
+                      "collapse-color-groups": false,
+                      "colorGroups": [],
+                      "collapse-display": false,
+                      "showArrow": true,
+                      "textFadeMultiplier": -3,
+                      "nodeSizeMultiplier": 1.27395833333333,
+                      "lineSizeMultiplier": 2.88177083333333,
+                      "collapse-forces": false,
+                      "centerStrength": 0.518713248970312,
+                      "repelStrength": 10,
+                      "linkStrength": 1,
+                      "linkDistance": 250,
+                      "scale": 0.3381653216861617,
+                      "close": true
+                    }
+                  },
+                  "icon": "lucide-git-fork",
+                  "title": "Graph view"
+                }
+              },
+              {
+                "id": "38eb5cc1cdb29beb",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-tags",
+                  "title": "Tags"
+                }
+              },
+              {
+                "id": "c822937dfa74080e",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-archive",
+                  "title": "All properties"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 340.5
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "command-palette:Open command palette": false,
+          "daily-notes:Open today's daily note": false,
+          "templates:Insert template": false,
+          "callout-manager:Insert Callout": false,
+          "graph:Open graph view": false,
+          "canvas:Create new canvas": false,
+          "bases:Create new base": false,
+          "table-editor-obsidian:Advanced Tables Toolbar": false,
+          "switcher:Open quick switcher": false,
+          "audio-recorder:Start/stop recording": false,
+          "templater-obsidian:Templater": false,
+          "obsidian-spaced-repetition:Review flashcards": false,
+          "markdown-importer:Open format converter": true,
+          "homepage:Open homepage": false,
+          "workspaces:Manage workspace layouts": false,
+          "note_uid_generator:Create aliases if missing": true
+        }
+      },
+      "active": "ce6e5fa307e64f2f",
+      "mtime": "2025-11-24T22:38:37+03:00"
+    },
+    "Project": {
+      "main": {
+        "id": "eacb3f54124e4289",
+        "type": "split",
+        "children": [
+          {
+            "id": "f5984a11b17228f7",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "f94fcc0e58ed806c",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Engineering/Software_Engineering/Programming_Languages/C_Sharp/Data_Structures/Hashmaps.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "pinned": true,
+                  "icon": "lucide-file",
+                  "title": "Hashmaps"
+                }
+              },
+              {
+                "id": "c9114e518d4e1c7c",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Network Security/Project/_Main Presentation.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "pinned": true,
+                  "icon": "lucide-file",
+                  "title": "_Main Presentation"
+                }
+              },
+              {
+                "id": "874c8ef167604641",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Engineering/Software_Engineering/Programming_Languages/C_Sharp/Basics/Keywords.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "Keywords"
+                }
+              }
+            ],
+            "currentTab": 1
+          },
+          {
+            "id": "7ae6630838fbb287",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "3262f70fd4d5812d",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Network Security/Project/Intrusion Detect & Prevention Systems Presentation.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "pinned": true,
+                  "icon": "lucide-file",
+                  "title": "Intrusion Detect & Prevention Systems Presentation"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "e2e8a3ef9ba6ab66",
+        "type": "split",
+        "children": [
+          {
+            "id": "ae74cda17264d7ae",
+            "type": "tabs",
+            "dimension": 63.49047141424273,
+            "children": [
+              {
+                "id": "1dedec2bc6bde9db",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": false
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "Files"
+                }
+              },
+              {
+                "id": "4f69c3af76067444",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "Java",
+                    "matchingCase": false,
+                    "explainSearch": false,
+                    "collapseAll": true,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical"
+                  },
+                  "icon": "lucide-search",
+                  "title": "Search"
+                }
+              },
+              {
+                "id": "e74e1ead6e89b746",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {},
+                  "icon": "lucide-bookmark",
+                  "title": "Bookmarks"
+                }
+              }
+            ]
+          },
+          {
+            "id": "adf2c60e3321141f",
+            "type": "tabs",
+            "dimension": 36.50952858575727,
+            "children": [
+              {
+                "id": "ffc2a9192a5e8b5d",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "file": "Network Security/Project/Intrusion Detect & Prevention Systems Presentation.md",
+                    "followCursor": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "Outline of Intrusion Detect & Prevention Systems Presentation"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 362.5
+      },
+      "right": {
+        "id": "e375f44c1a9f303c",
+        "type": "split",
+        "children": [
+          {
+            "id": "d77d97d3305a682e",
+            "type": "tabs",
+            "dimension": 30.426356589147286,
+            "children": [
+              {
+                "id": "1c4271ae35b8e855",
+                "type": "leaf",
+                "state": {
+                  "type": "file-properties",
+                  "state": {
+                    "file": "Network Security/Project/Intrusion Detect & Prevention Systems Presentation.md"
+                  },
+                  "icon": "lucide-info",
+                  "title": "File properties for Intrusion Detect & Prevention Systems Presentation"
+                }
+              },
+              {
+                "id": "c822937dfa74080e",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-archive",
+                  "title": "All properties"
+                }
+              },
+              {
+                "id": "38eb5cc1cdb29beb",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-tags",
+                  "title": "Tags"
+                }
+              },
+              {
+                "id": "d57e484a2e978ba6",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-archive",
+                  "title": "All properties"
+                }
+              },
+              {
+                "id": "1fced6b90780f416",
+                "type": "leaf",
+                "state": {
+                  "type": "review-queue-list-view",
+                  "state": {},
+                  "icon": "SpacedRepIcon",
+                  "title": "Notes Review Queue"
+                }
+              }
+            ]
+          },
+          {
+            "id": "c022190713330440",
+            "type": "tabs",
+            "dimension": 34.49612403100775,
+            "children": [
+              {
+                "id": "48a5fc23851649e8",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "Engineering/Software_Engineering/Programming/Programming_Paradigms/Functional_Programming/Debugging FP.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": false
+                  },
+                  "icon": "links-coming-in",
+                  "title": "Backlinks for Debugging FP"
+                }
+              },
+              {
+                "id": "09174896ee70d893",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "file": "Network Security/Project/Intrusion Detect & Prevention Systems Presentation.md",
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-going-out",
+                  "title": "Outgoing links from Intrusion Detect & Prevention Systems Presentation"
+                }
+              }
+            ],
+            "currentTab": 1
+          },
+          {
+            "id": "8fb82430ffccf73e",
+            "type": "tabs",
+            "dimension": 35.077519379844965,
+            "children": [
+              {
+                "id": "81a483f947948c94",
+                "type": "leaf",
+                "state": {
+                  "type": "localgraph",
+                  "state": {
+                    "file": "Network Security/Project/Intrusion Detect & Prevention Systems Presentation.md",
+                    "options": {
+                      "collapse-filter": false,
+                      "search": "",
+                      "localJumps": 2,
+                      "localBacklinks": true,
+                      "localForelinks": true,
+                      "localInterlinks": true,
+                      "showTags": false,
+                      "showAttachments": false,
+                      "hideUnresolved": false,
+                      "collapse-color-groups": false,
+                      "colorGroups": [],
+                      "collapse-display": false,
+                      "showArrow": true,
+                      "textFadeMultiplier": -3,
+                      "nodeSizeMultiplier": 1.27395833333333,
+                      "lineSizeMultiplier": 2.88177083333333,
+                      "collapse-forces": false,
+                      "centerStrength": 0.518713248970312,
+                      "repelStrength": 10,
+                      "linkStrength": 1,
+                      "linkDistance": 250,
+                      "scale": 0.3381653216861617,
+                      "close": true
+                    }
+                  },
+                  "icon": "lucide-git-fork",
+                  "title": "Graph of Intrusion Detect & Prevention Systems Presentation"
+                }
+              },
+              {
+                "id": "ce6e5fa307e64f2f",
+                "type": "leaf",
+                "state": {
+                  "type": "calendar",
+                  "state": {},
+                  "icon": "calendar-with-checkmark",
+                  "title": "Calendar"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 369.5,
+        "collapsed": true
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "note_uid_generator:Create aliases if missing": false,
+          "command-palette:Open command palette": false,
+          "homepage:Open homepage": false,
+          "workspaces:Manage workspace layouts": false,
+          "daily-notes:Open today's daily note": false,
+          "obsidian-spaced-repetition:Review flashcards": false,
+          "table-editor-obsidian:Advanced Tables Toolbar": false,
+          "bases:Create new base": false,
+          "markdown-importer:Open format converter": false,
+          "templates:Insert template": false,
+          "switcher:Open quick switcher": false,
+          "graph:Open graph view": false,
+          "canvas:Create new canvas": false,
+          "callout-manager:Insert Callout": false,
+          "templater-obsidian:Templater": false,
+          "audio-recorder:Start/stop recording": false
+        }
+      },
+      "active": "3262f70fd4d5812d",
+      "mtime": "2025-12-08T22:16:28+03:00"
+    }
+  },
+  "active": "Main Workspace Layout"
+}

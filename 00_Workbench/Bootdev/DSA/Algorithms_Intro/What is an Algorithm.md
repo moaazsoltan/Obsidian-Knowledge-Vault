@@ -1,0 +1,57 @@
+---
+tags:
+aliases: d0d99f64-f6fd-4642-bcb5-95366b69108e
+created: 2025-09-12 16:51:45
+modified: 2025-09-12 16:51:45
+visit-later: true
+parent:
+---
+# `= this.file.name`
+
+# Welcome to Data Structures and Algorithms
+
+The terms "data structures" and "algorithms" (DSA) were designed to scare young CS students into eating their vegetables. After this course, you'll come to see there is nothing to fear.
+
+## Goals of This Course
+
+1. **Learn to think algorithmically**. Break problems down into easier-to-solve parts.
+2. **Learn to think about how to organize data for more efficient access**. Break problems down into data models that make sense.
+3. **Learn and practice performance optimization**. Make your code run faster and more efficiently, even with more data.
+
+## What Is a Data Structure?
+
+Data structures are just organizational tools that allow for more advanced algorithms. You're already familiar with some of the simplest data structures:
+
+- **Lists**: Ordered collections of data
+- **Dictionaries**: Key -> value mappings
+- **Sets**: Unordered collections of unique data
+
+In this course we'll be exploring when you should use each of these, but we'll also cover more advanced structures like stacks, queues, and trees.
+
+## What Is an Algorithm?
+
+An ["algorithm"](https://en.wikipedia.org/wiki/Algorithm) is just a set of instructions that can be carried out to solve a problem. People use algorithms all the time without even realizing it. Practically every function you write in code is an algorithm (well, kinda), even if it's a simple one.
+
+We are going to start by focusing on algorithms, then move onto data structures. While it may sound complicated, you'll be introduced to these concepts step by step.
+
+## A Word of Warning
+
+**Don't worry about memorizing this stuff**. In particular, don't worry about memorizing the algorithms and data structures themselves. My philosophy is that it's mostly a waste of time to memorize anything that's a Google search away.
+
+Instead, focus on understanding how DSA works _at the moment_. You should understand what your code is doing and why - but that doesn't mean you need to memorize the code itself.
+
+# Algorithm
+
+In the context of computer science, an [algorithm](https://en.wikipedia.org/wiki/Algorithm) is a finite sequence of well-defined, computer-implementable instructions. In short, an algorithm is:
+
+- **Defined**: there is a specific sequence of steps that performs a task
+- **Unambiguous**: there is a "correct" and "incorrect" interpretation of the steps
+- **Implementable**: it can be executed using software and hardware
+
+Algorithms are usually written in ["pseudocode"](https://en.wikipedia.org/wiki/Pseudocode) (pronounced "sue-dough-code") because an algorithm is a higher-level description of a solution to a problem. An algorithm doesn't care if it's implemented in Python, Go, TypeScript, or (gasp) Java. Pseudocode is just plain English that describes the steps of the algorithm.
+
+Here's some pseudocode for a mystery algorithm:
+
+1. Start with an original string called `S` and a new empty string called `R`.
+2. Loop through `S` from its last character to its first character, and for each one, add it to the end of `R`.
+3. Once you’ve processed all the characters, return `R`.

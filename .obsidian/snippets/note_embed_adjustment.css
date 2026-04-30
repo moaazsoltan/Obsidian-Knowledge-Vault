@@ -1,0 +1,4 @@
+.markdown-embed {
+  height: attr(width px);
+  overflow: hidden;
+}

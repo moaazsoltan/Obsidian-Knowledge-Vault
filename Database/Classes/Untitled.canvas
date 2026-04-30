@@ -1,0 +1,12 @@
+{
+	"nodes":[
+		{"id":"b446aaa2f5891d1b","type":"text","text":"","x":-125,"y":-280,"width":250,"height":60},
+		{"id":"dbdee70513e62473","type":"text","text":"How","x":-125,"y":-160,"width":250,"height":60},
+		{"id":"9e86fedf308e3887","type":"text","text":"","x":260,"y":-250,"width":250,"height":60},
+		{"id":"2535c7367b3467a1","type":"text","text":"","x":280,"y":-130,"width":250,"height":60},
+		{"id":"66f2f3bc68ddda69","type":"text","text":"","x":300,"y":-30,"width":250,"height":60},
+		{"id":"50ea894fe5eddd0b","type":"text","text":"","x":-125,"y":160,"width":250,"height":60},
+		{"id":"25513b62fc1ed93a","type":"text","text":"DBMS","x":-420,"y":-30,"width":250,"height":60}
+	],
+	"edges":[]
+}

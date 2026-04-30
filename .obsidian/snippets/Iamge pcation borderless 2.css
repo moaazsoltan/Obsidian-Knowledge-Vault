@@ -1,0 +1,37 @@
+/* 1) Kill the outer card/border/background */
+.image-captions-figure,
+.image-captions-figure * {
+  box-shadow: none !important;
+}
+
+/* Wrapper itself */
+.image-captions-figure {
+  border: 0 !important;
+  background: transparent !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+}
+
+/* Image itself (themes sometimes add borders here) */
+.image-captions-figure img {
+  border: 0 !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+}
+
+/* 2) Kill the grey caption bar/background (covers multiple possible caption structures) */
+.image-captions-figure figcaption,
+.image-captions-figure .image-captions-caption,
+.image-captions-figure figcaption *,
+.image-captions-figure .image-captions-caption * {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Optional: remove “bar-like” padding so it looks like plain text under the image */
+.image-captions-figure figcaption,
+.image-captions-figure .image-captions-caption {
+  padding: 0.25em 0 0 !important;
+  margin: 0 !important;
+}

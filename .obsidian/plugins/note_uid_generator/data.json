@@ -1,0 +1,10 @@
+{
+  "uidKey": "aliases",
+  "autoGenerateUid": false,
+  "autoGenerationScope": "vault",
+  "autoGenerationFolder": "",
+  "autoGenerationExclusions": [],
+  "folderToClear": "Obsidian_Management",
+  "copyFormatString": "uid-{title}-{uidKey}:{uid}",
+  "copyFormatStringMissingUid": "{title} - No {uidKey}"
+}

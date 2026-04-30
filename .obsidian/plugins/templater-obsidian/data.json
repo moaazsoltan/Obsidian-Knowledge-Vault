@@ -1,0 +1,34 @@
+{
+  "command_timeout": 5,
+  "templates_folder": "",
+  "templates_pairs": [
+    [
+      "",
+      ""
+    ]
+  ],
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": false,
+  "enable_system_commands": false,
+  "shell_path": "",
+  "user_scripts_folder": "",
+  "enable_folder_templates": false,
+  "folder_templates": [],
+  "enable_file_templates": true,
+  "file_templates": [
+    {
+      "regex": "Untitled",
+      "template": "Obsidian_Management/Templates/new_note_template.md"
+    }
+  ],
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false,
+  "enabled_templates_hotkeys": [],
+  "startup_templates": [
+    "",
+    "",
+    ""
+  ],
+  "intellisense_render": 1,
+  "enable_ribbon_icon": true
+}

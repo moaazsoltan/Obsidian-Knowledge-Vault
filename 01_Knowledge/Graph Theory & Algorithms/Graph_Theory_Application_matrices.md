@@ -1,0 +1,66 @@
+---
+tags:
+aliases:
+created: 2025-12-14 18:19:26
+modified: 2025-12-18 13:56:25
+visit-later: true
+parent:
+uid:
+---
+# Graph Colouring Application Table
+
+### Graph Coloring Application Matrix
+
+| Concept / Theorem                        | Application / Question Trigger                                                                     | Key Procedure / Computation                                                                                                                                                                                           |
+| :--------------------------------------- | :------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Edge Coloring** ($\psi_e(G)$)          | "Find the minimum number of colors to color the **edges**."                                        | $\bullet$ Lower Bound: $\psi_e(G) \ge \Delta$ (max degree). <br> $\bullet$ **Bipartite Graphs:** $\psi_e(G) = \Delta$. <br> $\bullet$ **Complete Graphs ($K_n$):** $\Delta$ if $n$ is even; $\Delta+1$ if $n$ is odd. |
+| **Vizing's Theorem**                     | Possible range for the edge-chromatic index of a simple graph(No loops or parallel edges           | Calculate $\Delta$. The index $\psi_e(G)$ is either: $$\Delta \le \psi_e(G) \le \Delta + 1$$                                                                                                                          |
+| **Vizing's Theorem** with Parallel Edges | Possible range for the edge-chromatic index of a simple graph(No loops or parallel edges           | Δ ≤ ψe(G) ≤ Δ + M<br>M (multiplicity): maximum number of edges joining any two vertices.<br>For any M, there exists a multi-graph such that ψe(G) = Δ + M                                                             |
+| **Vertex Coloring** ($\psi_v(G)$)        | "Find the minimum colors for **vertices**." <br> "Schedule classes/exams with minimum time slots." | $\bullet$ Upper Bound: $\psi_v(G) \le \Delta + 1$ is always sufficient. <br> $\bullet$ **Application:** Nodes = Tasks, Edges = Conflicts. Finding min slots = finding $\psi_v(G)$.                                    |
+| **Brooks' Theorem**                      | "Find a tighter upper bound for vertex colouring."                                                 | $\psi_v(G) \le \Delta$ unless the graph is: <br> 1. A **Complete Graph** ($K_n$) <br> 2. An **Odd Cycle** ($C_{2k+1}$)                                                                                                |
+| **Chromatic Polynomial** ($P_k(G)$)      | "Find the **number of ways** to color a graph with $k$ colors."                                    | Use the Deletion-Contraction formula: $$P_k(G) = P_k(G - e) - P_k(G \circ e)$$ <br> $\bullet$ **Tree:** $k(k-1)^{n-1}$ <br> $\bullet$ **Complete ($K_n$):** $k(k-1)\dots(k-n+1)$                                      |
+| **Four Color Theorem**                   | "Color the **regions/faces** of a planar map."                                                     | Planar maps require $\le 4$ colors. This is equivalent to vertex coloring the **dual graph**.                                                                                                                         |
+| **Critical Graphs**                      | "Is this graph $k$-critical?"                                                                      | Check if removing *any* edge/vertex reduces $\psi_v(G)$. If $G$ is $k$-critical, then the minimum degree $\delta(G)$ must satisfy: $$\delta(G) \ge k-1$$                                                              |
+
+
+### 🎨 Application Matrix: Graph Colouring
+
+| Concept / Theorem                   | Application / Question Trigger (When to use it?)                                                                    | Key Procedure / Computation (How to do it?)                                                                                                                              |
+| :---------------------------------- | :------------------------------------------------------------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Edge Coloring ($\Psi_e(G)$)**     | "Find the minimum number of colors to color the **edges**."                                                         | Lower Bound: Always $\ge \Delta$ (max degree). For Bipartite Graphs: $\Psi_e(G)=\Delta$. For Complete Graphs ($K_n$): $\Delta$ if $n$ is even; $\Delta+1$ if $n$ is odd. |
+| **Vizing's Theorem**                | "Determine the possible range for the edge-chromatic index."                                                        | Calculate $\Delta$. The index $\Psi_e(G)$ is either **$\Delta$** or **$\Delta + 1$**.                                                                                    |
+| **Vertex Coloring ($\Psi_v(G)$)**   | "Find the minimum colors for **vertices** (chromatic number)." or "Schedule classes/exams with minimum time slots." | Upper Bound: $\Delta + 1$ is always sufficient. If the graph is planar, then $\Psi_v(G) \le 4$.                                                                          |
+| **Brooks' Theorem**                 | "Find a tighter upper bound for the chromatic number than $\Delta+1$."                                              | Check if the graph is a Complete Graph or an Odd Cycle. If **neither**, then $\Psi_v(G) \le \Delta$.                                                                     |
+| **Chromatic Polynomial ($P_k(G)$)** | "Find the **number of ways** to color a graph with $k$ colors."                                                     | **Deletion/Contraction:** $P_k(G) = P_k(G - e) - P_k(G \circ e)$. **Tree:** $k(k-1)^{n-1}$. **Complete ($K_n$):** $k(k-1)...(k-n+1)$.                                    |
+| **Four Color Theorem**              | "Color the **regions/faces** of a planar map."                                                                      | The minimum number of colors required is 4, which is equivalent to vertex coloring the dual graph.                                                                       |
+| **Critical Graphs**                 | "Is this graph $k$-critical?"                                                                                       | Check if removing *any* edge or vertex reduces the chromatic number. A $k$-critical graph must satisfy the minimum degree condition: $\delta \ge k-1$.                   |
+| **Mycielski's Construction**        | "Construct a triangle-free graph with a high chromatic number."                                                     | Recursive construction creates a graph with no $K_3$ but chromatic number $k+1$.                                                                                         |
+
+### Networks and Flows Application Matrix
+
+| Concept / Theorem     | Application / Question Trigger                                  | Key Procedure / Computation                                                                                                                             |
+| :-------------------- | :-------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Max-Flow Min-Cut**  | "What is the maximum flow capacity?" or "Find the minimum cut." | Max flow value = Capacity of the minimum cut. Identify the cut by finding vertices reachable from source in the final residual graph.                   |
+| **Ford-Fulkerson**    | "Step-by-step max flow calculation."                            | 1. Find an augmenting path from source $x$ to sink $y$. <br> 2. Determine bottleneck capacity $b$. <br> 3. Update flow and repeat until no paths exist. |
+| **Flow Conservation** | "Is this a valid flow?"                                         | For every vertex $v$ (except source/sink): $$\sum_{u} f(u,v) = \sum_{w} f(v,w)$$ (Inflow = Outflow).                                                    |
+| **Postman Problem**   | "Find the minimum-weight circuit traversing all edges."         | 1. Identify odd-degree vertices. <br> 2. Find min-weight matching between them. <br> 3. Duplicate those edges and find an Eulerian circuit.             |
+
+
+### Matchings Application Matrix
+
+| Concept / Theorem      | Application / Question Trigger                | Key Procedure / Computation                                                                                                                                                         |      |                                                  |     |                                            |     |      |
+| :--------------------- | :-------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---- | ------------------------------------------------ | --- | ------------------------------------------ | --- | ---- |
+| **Bipartite Matching** | "Max matching in a bipartite graph."          | Convert to a Max Flow problem: <br> 1. Add source $s$ and sink $t$. <br> 2. Add edges from $s$ to set $U$ and set $W$ to $t$ with capacity 1. <br> 3. Max flow = Max matching size. |      |                                                  |     |                                            |     |      |
+| **Hall's Condition**   | "Does a complete matching exist for set $X$?" | A matching covering $X$ exists if and only if for every subset $S \subseteq X$: $$                                                                                                  | N(S) | \ge                                              | S   | $$ (Where $N(S)$ is the set of neighbors). |     |      |
+| **Blossom Algorithm**  | "Max matching in non-bipartite graphs."       | Identify "Blossoms" (odd-length cycles). "Shrink" the blossom into a single vertex, find an augmenting path, and "expand" the blossom back.                                         |      |                                                  |     |                                            |     |      |
+| **Perfect Matching**   | "Can everyone be paired?"                     | Requires $                                                                                                                                                                          | V    | $ to be even. A perfect matching $M$ satisfies $ | M   | =                                          | V   | /2$. |
+
+
+### Planar Graphs Application Matrix
+
+| Concept / Theorem      | Application / Question Trigger                 | Key Procedure / Computation                                                                                                                |     |                                                                                                                                                           |
+| :--------------------- | :--------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------- | --- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Euler's Formula**    | "Relation between vertices, edges, and faces." | For a connected planar graph: $$n - \|E\| + f = 2$$                                                                                        |     |                                                                                                                                                           |
+| **Non-Planarity Test** | "Prove the graph is not planar."               | 1. Check if $                                                                                                                              | E   | > 3n - 6$ (for simple graphs with $n \ge 3$). <br> 2. Check for **Kuratowski Subdivisions**: Does it contain a $K_5$ or $K_{3,3}$ as a minor/subdivision? |
+| **Dual Graphs**        | "Find the dual $G^*$ of a planar graph $G$."   | 1. Place a vertex in each face of $G$. <br> 2. Draw an edge between dual vertices if the corresponding faces in $G$ share a boundary edge. |     |                                                                                                                                                           |
+| **Grötzsch's Theorem** | "Coloring planar graphs without triangles."    | If a planar graph has no triangles ($C_3$), it is 3-colorable ($\psi_v(G) \le 3$).                                                         |     |                                                                                                                                                           |

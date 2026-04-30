@@ -1,0 +1,26 @@
+{
+  "showLineNumber": true,
+  "strictLineBreaks": false,
+  "defaultViewMode": "preview",
+  "foldIndent": true,
+  "readableLineLength": false,
+  "vimMode": false,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "Obsidian_Management/Buffer",
+  "alwaysUpdateLinks": true,
+  "propertiesInDocument": "hidden",
+  "trashOption": "local",
+  "promptDelete": true,
+  "attachmentFolderPath": "Obsidian_Management/attachments",
+  "showUnsupportedFiles": true,
+  "newLinkFormat": "absolute",
+  "showInlineTitle": true,
+  "mobilePullAction": "workspaces:load",
+  "pdfExportSettings": {
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  },
+  "focusNewTab": true
+}

@@ -1,0 +1,4 @@
+---
+aliases:
+  - Variables (Python)
+---

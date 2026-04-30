@@ -1,0 +1,9 @@
+{
+  "openInNewTab": true,
+  "deduplicateTabs": true,
+  "deduplicateAcrossTabGroups": false,
+  "newTabPlacement": "after-active",
+  "newTabTabGroupPlacement": "same",
+  "modClickBehavior": "tab",
+  "openInSameTabOnModClick": false
+}

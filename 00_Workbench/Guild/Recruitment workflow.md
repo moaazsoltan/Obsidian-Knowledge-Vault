@@ -1,0 +1,11 @@
+---
+modified: 2026-02-08 15:53:20
+---
+- Recruitment Sync meetings
+- Lead generation
+	-  Quotas
+- Scheduling
+- Rest is the same trial review
+- I assign it to people
+	- @tag em for warcraft logs
+	- 

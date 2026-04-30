@@ -1,0 +1,12 @@
+/* Targets ONLY Dataview lists */
+.markdown-rendered .dataview.list-view-ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+/* Specifically for list items */
+.markdown-rendered .dataview.list-view-ul li {
+    padding-left: 0;
+    margin-left: 0;
+}

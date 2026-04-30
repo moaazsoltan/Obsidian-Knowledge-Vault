@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"0c70807ede3f7ee1","type":"text","text":"Network Security","x":500,"y":-320,"width":250,"height":60,"color":"#871490"},
+		{"id":"ff3e512ad982efec","type":"text","text":"Software Security","x":500,"y":-460,"width":250,"height":60,"color":"3"},
+		{"id":"edddb8629dcde26e","type":"text","text":"Cryptography","x":500,"y":-680,"width":250,"height":60,"color":"4"},
+		{"id":"60494b6d58804dad","type":"text","text":"Information & Computer Security","x":500,"y":-560,"width":289,"height":50,"color":"5"},
+		{"id":"ce4cfa5845df7708","type":"text","text":"**Cybersecurity**","x":160,"y":-510,"width":160,"height":60,"color":"1"}
+	],
+	"edges":[
+		{"id":"19d37d355ddac355","fromNode":"ce4cfa5845df7708","fromSide":"right","toNode":"edddb8629dcde26e","toSide":"left"},
+		{"id":"ca63bdb6d0853fb7","fromNode":"ce4cfa5845df7708","fromSide":"right","toNode":"ff3e512ad982efec","toSide":"left"},
+		{"id":"34f444706c263e59","fromNode":"ce4cfa5845df7708","fromSide":"right","toNode":"0c70807ede3f7ee1","toSide":"left"},
+		{"id":"4e2fe9adbdcfe37d","fromNode":"ce4cfa5845df7708","fromSide":"right","toNode":"60494b6d58804dad","toSide":"left"}
+	]
+}

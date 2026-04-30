@@ -1,0 +1,45 @@
+/* 1. Transparent figure wrapper */
+.image-captions-figure {
+  border: 0 !important;
+  background: transparent !important;
+  padding: 0 !important;
+  /* margin: 1em auto !important; <— Use auto here to allow the whole block to center */
+}
+
+/* 2. Image: Remove borders but ALLOW auto margins */
+.image-captions-figure img {
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  display: block !important;
+  /* margin: 0 !important; <— REMOVED: This was blocking the 'center' keyword */
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* 3. Caption bar styling (Your preferred look) */
+.image-captions-figure figcaption,
+.image-captions-figure .image-captions-caption {
+  background: var(--background-secondary) !important;
+  border: 1px solid var(--background-modifier-border) !important;
+  padding: 6px 10px !important;
+  margin: 0 !important;
+  white-space: normal !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  color: var(--text-muted);
+}
+
+/* 4. Align the caption text if the plugin is centering the figure */
+.image-captions-figure.center figcaption {
+  text-align: center !important;
+}
+
+/* 5. Removes focus outlines/shadows */
+.image-captions-figure .internal-embed:focus,
+.image-captions-figure .internal-embed:focus-within,
+.image-captions-figure .internal-embed:hover,
+.image-captions-figure .image-embed:hover {
+  outline: none !important;
+  box-shadow: none !important;
+}
